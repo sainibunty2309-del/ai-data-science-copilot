@@ -1,0 +1,25 @@
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.local
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Datasets and generated reports (Keep folders via .gitkeep, ignore data outputs)
+data/*
+!data/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# System/IDE config folders
+.vscode/
+.idea/
+.gemini/
+.DS_Store
